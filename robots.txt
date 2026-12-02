@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tuwebentresdias.github.io/destapes-valent-n/sitemap.xml
