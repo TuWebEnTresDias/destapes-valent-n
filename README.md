@@ -5,7 +5,7 @@ Sitio estático personalizado para GitHub Pages.
 ## Datos incluidos
 
 - Servicio declarado: destapes en general.
-- Zona: Mar del Plata y zonas aledañas; Santa Clara y Chapadmalal como referencias mencionadas por Valentín.
+- Zona principal: Mar del Plata. Cobertura secundaria: Santa Clara, Chapadmalal y zonas aledañas, según lo indicado por Valentín.
 - Contacto: teléfono y WhatsApp del registro del negocio.
 - Disponibilidad: la ficha del negocio indica atención las 24 horas.
 - Imagen: foto compartida por Valentín en su chat.
